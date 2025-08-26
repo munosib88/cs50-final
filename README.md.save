@@ -1,0 +1,58 @@
+# Flashcard Quiz App
+
+#### Video Demo: https://youtu.be/your-video-link-here
+This project is a command-line Flashcard Quiz App written in C as my final project for CS50x.
+
+The application loads questions and answers from a plain text file (`flashcards.txt`). Each flashcard is represented by two lines in the file — one line for the question and the next for the answer.
+
+When run, the program:
+- Reads flashcards from the file
+- Presents questions one by one
+- Accepts user input as answers
+- Compares answers case-insensitively
+- Gives feedback (correct or incorrect)
+- Tracks the user’s total score
+
+---
+
+### Files in this project:
+
+- `flashcards.c`: The main C source code for the quiz program.
+- `flashcards.txt`: A text file containing the flashcard questions and answers.
+- `README.md`: This file, explaining the project and how it works.
+
+---
+
+### How it works:
+
+The program uses standard C libraries (`stdio.h`, `string.h`) to handle file I/O and string comparison.
+
+The file is read line-by-line in pairs — first a question, then its answer. These are stored in a `Flashcard` struct array. The quiz then runs interactively in the Terminal.
+
+---
+
+### Lessons learned:
+
+In building this, I learned:
+- File reading and error checking in C
+- String manipulation and buffer handling
+- How to compile and run C programs on the command line
+- Structs and arrays for managing data
+
+---
+
+### Future improvements:
+
+In the future, I’d like to:
+- Add shuffle/randomization
+- Support multiple flashcard decks
+- Add a timer or scoring system with difficulty levels
+- Create a GUI version with buttons and input boxes
+
+---
+
+### Notes:
+
+This project was created and compiled on macOS using the `clang` compiler. I used `nano` to edit files and the Terminal to compile and run the program. I used ChatGPT for guidance and debugging, and this is noted in the comments of `flashcards.c`.
+
+
